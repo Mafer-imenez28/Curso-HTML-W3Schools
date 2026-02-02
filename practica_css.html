@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Menú Digital - Curso CSS</title>
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* APARTADO 1, 3 y 5: SINTAXIS, COMENTARIOS Y FONDOS */
+        /* Estilo general para que parezca un mantel elegante */
+        body {
+            background-color: #fdf2e9; /* Un color crema suave */
+            color: #4a2c2a;            /* APARTADO 11: Texto color chocolate */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* APARTADO 12 */
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* APARTADO 2: SELECTORES */
+        h1 {
+            color: #d35400; /* APARTADO 4: Color naranja calabaza */
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        #especialidad-dia { /* Selector de ID para el plato estrella */
+            color: #c0392b;
+            font-size: 45px;
+            text-decoration: underline;
+        }
+
+        .texto-centrado { /* Selector de Clase */
+            text-align: center;
+        }
+
+        /* APARTADO 6: BORDES (Como un marco de cuadro de comida) */
+        .plato-borde {
+            border-style: groove;
+            border-width: 8px;
+            border-color: #d35400;
+            padding: 15px;
+            background-color: white;
+        }
+
+        /* APARTADO 7, 8 y 9: MARGEN, RELLENO Y ANCHURA */
+        .tarjeta-comida {
+            margin: 30px auto; /* Centra el platillo */
+            padding: 25px;      /* Espacio para que la "comida" respire */
+            width: 80%;         /* Se adapta a la pantalla */
+            max-width: 500px;   /* APARTADO 9: No crece más de esto */
+            background-color: #ffffff;
+            box-sizing: border-box; /* APARTADO 8: Ajuste perfecto */
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* APARTADO 10: MODELO DE CAJA */
+        .box-model-demo {
+            width: 100%;
+            padding: 20px;
+            border: 10px solid #27ae60; /* Verde lechuga */
+            margin: 15px 0;
+            background-color: rgba(39, 174, 96, 0.1); /* Fondo con opacidad */
+        }
+
+        /* APARTADO 12: FUENTES */
+        .fuente-elegante { font-family: "Times New Roman", Times, serif; }
+        .fuente-moderna { font-family: "Lucida Console", "Courier New", monospace; }
+
+    </style>
+</head>
+<body>
+
+    <h1>Mina de Antojos - CSS Gourmet</h1>
+
+    <h2 id="especialidad-dia" class="texto-centrado">Tacos al Pastor Especiales</h2>
+
+    <div class="tarjeta-comida plato-borde texto-centrado">
+        <h3 class="fuente-elegante">Pizza Pepperoni Suprema</h3>
+        <p>Esta tarjeta usa el <b>Box Model</b> de CSS para separar el borde del delicioso contenido.</p>
+        
+        <div class="box-model-demo">
+            <p>Relleno (Padding): 20px</p>
+            <p>Borde: 10px Verde</p>
+        </div>
+    </div>
+
+    
+
+    <div style="background-color: DodgerBlue; color: white; padding: 20px; border-radius: 50px; text-align: center;">
+        <h2>Postre: Helado de Arándano</h2>
+        <p>Usando fondos "DodgerBlue" y bordes redondeados.</p>
+    </div>
+
+    <section class="texto-centrado" style="margin-top: 40px;">
+        <h2>Apartado 13: Utensilios de Diseño</h2>
+        <i class="fas fa-utensils" style="font-size:48px;color:#d35400"></i>
+        <i class="material-icons" style="font-size:55px;color:#27ae60">restaurant_menu</i>
+        <i class="fas fa-pizza-slice" style="font-size:48px;color:#f1c40f"></i>
+        <p>Iconos de Font Awesome y Google Material para decorar el menú.</p>
+    </section>
+
+    <footer class="texto-centrado" style="margin-top: 50px; color: #7f8c8d; font-style: italic;">
+        <hr>
+        <p>Buen provecho - Tu nombre de Chef Programador &copy; 2024</p>
+    </footer>
+
+</body>
+</html>
